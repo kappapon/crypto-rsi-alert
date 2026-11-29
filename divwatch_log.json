@@ -21047,6 +21047,20 @@
       "ts": "2026-11-29T13:02:47.610Z",
       "id": "confirmed:LDO_USDT:gate:2026-11-29T11:02:48.296Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.15006,
+      "armed_ts": "2026-11-29T11:32:53.741Z",
+      "entry": 0.1499,
+      "label": "JST",
+      "peak_high": 0.15037,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.150510714285714,
+      "symbol": "JST_USDT",
+      "ts": "2026-11-29T17:03:09.108Z",
+      "id": "confirmed:JST_USDT:gate:2026-11-29T11:32:53.741Z",
+      "status": "pending"
     }
   ]
 }
