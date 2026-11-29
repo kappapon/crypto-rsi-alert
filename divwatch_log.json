@@ -20797,7 +20797,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-11-27T19:18:07.139Z",
       "id": "confirmed:JST_USDT:gate:2026-11-27T18:02:57.847Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.825,
+      "stopped": true,
+      "stop_ts": "2026-11-28T19:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.147661428571429,
+      "closed_at": "2026-11-28T19:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
@@ -20872,7 +20880,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-11-28T00:18:07.876Z",
       "id": "confirmed:JST_USDT:gate:2026-11-27T19:33:06.771Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 5.904,
+      "stopped": true,
+      "stop_ts": "2026-11-28T19:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.147703571428571,
+      "closed_at": "2026-11-28T19:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
