@@ -21100,6 +21100,20 @@
       "ts": "2026-11-29T19:45:00.000Z",
       "id": "armed:JST_USDT:gate:2026-11-29T19:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.052885,
+      "armed_ts": "2026-11-29T17:33:08.221Z",
+      "entry": 0.051763,
+      "label": "BULLA",
+      "peak_high": 0.05719,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0582204642857143,
+      "symbol": "BULLA_USDT",
+      "ts": "2026-11-29T20:33:12.682Z",
+      "id": "confirmed:BULLA_USDT:gate:2026-11-29T17:33:08.221Z",
+      "status": "pending"
     }
   ]
 }
