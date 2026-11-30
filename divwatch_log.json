@@ -21436,6 +21436,19 @@
       "ts": "2026-11-30T17:03:01.169Z",
       "id": "confirmed:KAITO_USDT:gate:2026-11-30T11:33:00.715Z",
       "status": "pending"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.16951,
+      "p1_rsi": 71.8705939799843,
+      "p2_high": 0.17346,
+      "p2_rsi": 71.3830343619888,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-11-30T21:00:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-11-30T21:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
