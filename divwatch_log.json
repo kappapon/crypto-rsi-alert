@@ -21356,6 +21356,19 @@
       "ts": "2026-11-30T10:45:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-11-30T10:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_low": 0.11241,
+      "p1_rsi": 31.6162306100681,
+      "p2_low": 0.10917,
+      "p2_rsi": 44.1464348703574,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TA_USDT",
+      "ts": "2026-11-30T13:00:00.000Z",
+      "id": "flip:TA_USDT:gate:2026-11-30T13:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
