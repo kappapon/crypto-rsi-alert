@@ -21262,6 +21262,20 @@
       "ts": "2026-11-30T06:33:04.348Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T04:48:04.383Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.11771,
+      "armed_ts": "2026-11-30T05:48:04.944Z",
+      "entry": 0.1165,
+      "label": "TA",
+      "peak_high": 0.11904,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.119512142857143,
+      "symbol": "TA_USDT",
+      "ts": "2026-11-30T07:18:05.613Z",
+      "id": "confirmed:TA_USDT:gate:2026-11-30T05:48:04.944Z",
+      "status": "pending"
     }
   ]
 }
