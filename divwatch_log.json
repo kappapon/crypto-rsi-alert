@@ -21382,6 +21382,19 @@
       "ts": "2026-11-30T14:30:00.000Z",
       "id": "flip:BULLA_USDT:gate:2026-11-30T14:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TAC",
+      "p1_high": 0.001159,
+      "p1_rsi": 67.50017640418,
+      "p2_high": 0.001172,
+      "p2_rsi": 59.7107912400939,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TAC_USDT",
+      "ts": "2026-11-30T14:45:00.000Z",
+      "id": "armed:TAC_USDT:gate:2026-11-30T14:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
