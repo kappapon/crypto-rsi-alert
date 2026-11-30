@@ -21422,6 +21422,20 @@
       "ts": "2026-11-30T16:48:04.546Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T15:33:04.504Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.1558,
+      "armed_ts": "2026-11-30T11:33:00.715Z",
+      "entry": 0.1555,
+      "label": "KAITO",
+      "peak_high": 0.1562,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.157142857142857,
+      "symbol": "KAITO_USDT",
+      "ts": "2026-11-30T17:03:01.169Z",
+      "id": "confirmed:KAITO_USDT:gate:2026-11-30T11:33:00.715Z",
+      "status": "pending"
     }
   ]
 }
