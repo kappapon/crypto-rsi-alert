@@ -39954,6 +39954,18 @@
       "id": "TMO_USDT:support_break:2026-11-30T00:24:12.776763+00:00",
       "status": "pending",
       "repeats": 1
+    },
+    {
+      "symbol": "TAKE_USDT",
+      "exchange": "gateio_futures",
+      "type": "support_break",
+      "direction": "short",
+      "ts": "2026-11-30T04:24:15.891841+00:00",
+      "price": 0.06456,
+      "funding": 0.005,
+      "id": "TAKE_USDT:support_break:2026-11-30T04:24:15.891841+00:00",
+      "status": "pending",
+      "repeats": 1
     }
   ]
 }
