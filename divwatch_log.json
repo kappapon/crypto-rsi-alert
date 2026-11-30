@@ -21395,6 +21395,19 @@
       "ts": "2026-11-30T14:45:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-11-30T14:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_high": 0.11904,
+      "p1_rsi": 66.0546878678548,
+      "p2_high": 0.12147,
+      "p2_rsi": 40.997006039735,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TA_USDT",
+      "ts": "2026-11-30T15:45:00.000Z",
+      "id": "armed:TA_USDT:gate:2026-11-30T15:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
