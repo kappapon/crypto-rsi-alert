@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T00:25:23+00:00",
+  "updated": "2026-11-30T00:26:59+00:00",
   "overall": {
-    "n": 2139,
-    "hit_rate": 0.367,
-    "avg_r": -0.069,
-    "pending": 9
+    "n": 2141,
+    "hit_rate": 0.368,
+    "avg_r": -0.07,
+    "pending": 8
   },
   "per_type": {
     "breakout": {
@@ -26,13 +26,13 @@
       "expiry": 14
     },
     "rejection": {
-      "n": 683,
-      "hit_rate": 0.378,
+      "n": 684,
+      "hit_rate": 0.379,
       "avg_r": -0.086,
-      "sum_r": -58.86,
+      "sum_r": -58.7,
       "tp": 120,
       "sl": 390,
-      "expiry": 173
+      "expiry": 174
     },
     "resistance_test": {
       "n": 290,
@@ -44,12 +44,12 @@
       "expiry": 23
     },
     "support_break": {
-      "n": 870,
-      "hit_rate": 0.383,
-      "avg_r": -0.058,
-      "sum_r": -50.45,
+      "n": 871,
+      "hit_rate": 0.382,
+      "avg_r": -0.059,
+      "sum_r": -51.45,
       "tp": 166,
-      "sl": 489,
+      "sl": 490,
       "expiry": 215
     }
   }
