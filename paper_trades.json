@@ -10900,6 +10900,23 @@
       "symbol": "DODOUSDT",
       "tau": 0.35,
       "tp": 0.037116058132768255
+    },
+    {
+      "atr": 0.12822631810234275,
+      "breadth": 1,
+      "entry": 1.284,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-01T00:27:45+00:00",
+      "prob": 0.391,
+      "pump_pct": 1.4569,
+      "sl": 1.4122263181023427,
+      "stage": "early",
+      "stage_frac": 0.3305,
+      "status": "open",
+      "symbol": "EULUSDT",
+      "tau": 0.35,
+      "tp": 1.0275473637953145
     }
   ]
 }
