@@ -21548,6 +21548,19 @@
       "ts": "2026-11-30T23:15:00.000Z",
       "id": "armed:LDO_USDT:gate:2026-11-30T23:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_low": 0.10265,
+      "p1_rsi": 16.1789190659539,
+      "p2_low": 0.10199,
+      "p2_rsi": 32.6027809090522,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-01T00:15:00.000Z",
+      "id": "flip:TA_USDT:gate:2026-12-01T00:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
