@@ -21641,6 +21641,19 @@
       "ts": "2026-12-01T18:45:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-01T18:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BULLA",
+      "p1_high": 0.057822,
+      "p1_rsi": 76.438332459345,
+      "p2_high": 0.060747,
+      "p2_rsi": 73.7791431103133,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-01T19:45:00.000Z",
+      "id": "armed:BULLA_USDT:gate:2026-12-01T19:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
