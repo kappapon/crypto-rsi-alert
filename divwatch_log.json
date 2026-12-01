@@ -21615,6 +21615,19 @@
       "ts": "2026-12-01T16:17:43.353Z",
       "id": "confirmed:AKE_USDT:gate:2026-12-01T15:47:45.193Z",
       "status": "pending"
+    },
+    {
+      "label": "JST",
+      "p1_low": 0.15774,
+      "p1_rsi": 33.8754502006277,
+      "p2_low": 0.156,
+      "p2_rsi": 34.3055904528673,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-01T17:00:00.000Z",
+      "id": "flip:JST_USDT:gate:2026-12-01T17:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
