@@ -21167,7 +21167,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-11-29T21:48:04.902Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-29T17:48:03.597Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.256,
+      "stopped": true,
+      "stop_ts": "2026-11-30T06:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00111882142857143,
+      "closed_at": "2026-11-30T06:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.15525,
@@ -21181,7 +21189,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-11-30T03:33:08.638Z",
       "id": "confirmed:JST_USDT:gate:2026-11-29T20:33:09.046Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-11-30T04:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.156141785714286,
+      "closed_at": "2026-11-30T04:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BULLA",
@@ -21234,7 +21250,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-11-30T05:33:08.408Z",
       "id": "confirmed:JST_USDT:gate:2026-11-30T04:03:08.377Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.212,
+      "stopped": true,
+      "stop_ts": "2026-11-30T07:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.15695,
+      "closed_at": "2026-11-30T07:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TA",
@@ -21261,7 +21285,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-11-30T06:33:04.348Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T04:48:04.383Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.228,
+      "stopped": true,
+      "stop_ts": "2026-11-30T07:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00112414285714286,
+      "closed_at": "2026-11-30T07:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.11771,
@@ -21275,7 +21307,15 @@
       "symbol": "TA_USDT",
       "ts": "2026-11-30T07:18:05.613Z",
       "id": "confirmed:TA_USDT:gate:2026-11-30T05:48:04.944Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 2.433,
+      "stopped": true,
+      "stop_ts": "2026-11-30T16:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.119512142857143,
+      "closed_at": "2026-11-30T16:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
@@ -21315,7 +21355,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-11-30T08:18:03.711Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T07:48:03.637Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.521,
+      "stopped": true,
+      "stop_ts": "2026-11-30T09:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00113496428571429,
+      "closed_at": "2026-11-30T09:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TAC",
@@ -21342,7 +21390,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-11-30T09:33:04.785Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T08:48:03.672Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.492,
+      "stopped": true,
+      "stop_ts": "2026-11-30T10:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00114125,
+      "closed_at": "2026-11-30T10:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "KAITO",
@@ -21421,7 +21477,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-11-30T16:48:04.546Z",
       "id": "confirmed:TAC_USDT:gate:2026-11-30T15:33:04.504Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.966,
+      "stopped": true,
+      "stop_ts": "2026-11-30T23:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00118075,
+      "closed_at": "2026-11-30T23:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.1558,
@@ -21435,7 +21499,15 @@
       "symbol": "KAITO_USDT",
       "ts": "2026-11-30T17:03:01.169Z",
       "id": "confirmed:KAITO_USDT:gate:2026-11-30T11:33:00.715Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.157,
+      "stopped": true,
+      "stop_ts": "2026-11-30T23:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.157142857142857,
+      "closed_at": "2026-11-30T23:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
