@@ -21816,6 +21816,19 @@
       "ts": "2026-12-02T17:30:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-02T17:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_low": 0.15694,
+      "p1_rsi": 24.4271410520368,
+      "p2_low": 0.15599,
+      "p2_rsi": 29.6128258351382,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-02T21:45:00.000Z",
+      "id": "flip:JST_USDT:gate:2026-12-02T21:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
