@@ -21724,6 +21724,19 @@
       "ts": "2026-12-02T06:32:19.889Z",
       "id": "confirmed:BULLA_USDT:gate:2026-12-01T20:32:15.875Z",
       "status": "pending"
+    },
+    {
+      "label": "BULLA",
+      "p1_high": 0.060747,
+      "p1_rsi": 73.7884795811928,
+      "p2_high": 0.06094,
+      "p2_rsi": 72.0240316605949,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-02T06:15:00.000Z",
+      "id": "armed:BULLA_USDT:gate:2026-12-02T06:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
