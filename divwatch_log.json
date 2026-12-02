@@ -21153,7 +21153,15 @@
       "symbol": "BULLA_USDT",
       "ts": "2026-11-29T20:33:12.682Z",
       "id": "confirmed:BULLA_USDT:gate:2026-11-29T17:33:08.221Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.242,
+      "stopped": true,
+      "stop_ts": "2026-12-01T19:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.0582204642857143,
+      "closed_at": "2026-12-01T19:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.001079,
@@ -21614,7 +21622,15 @@
       "symbol": "AKE_USDT",
       "ts": "2026-12-01T16:17:43.353Z",
       "id": "confirmed:AKE_USDT:gate:2026-12-01T15:47:45.193Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.134,
+      "stopped": true,
+      "stop_ts": "2026-12-01T16:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00101115,
+      "closed_at": "2026-12-01T16:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
