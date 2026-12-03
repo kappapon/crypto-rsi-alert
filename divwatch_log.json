@@ -21078,7 +21078,15 @@
       "symbol": "LDO_USDT",
       "ts": "2026-11-29T13:02:47.610Z",
       "id": "confirmed:LDO_USDT:gate:2026-11-29T11:02:48.296Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.592,
+      "mfe_r": 0.885,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": -0.021,
+      "exit": 0.2386,
+      "closed_at": "2026-12-02T13:02:47+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.15006,
@@ -21709,7 +21717,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-02T06:32:12.464Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-01T19:32:12.536Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-02T07:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00119064285714286,
+      "closed_at": "2026-12-02T07:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.060747,
@@ -21723,7 +21739,15 @@
       "symbol": "BULLA_USDT",
       "ts": "2026-12-02T06:32:19.889Z",
       "id": "confirmed:BULLA_USDT:gate:2026-12-01T20:32:15.875Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 7.619,
+      "stopped": true,
+      "stop_ts": "2026-12-02T17:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.06158375,
+      "closed_at": "2026-12-02T17:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BULLA",
