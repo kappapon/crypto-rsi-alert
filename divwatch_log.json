@@ -21550,7 +21550,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-11-30T22:48:08.643Z",
       "id": "confirmed:JST_USDT:gate:2026-11-30T21:48:08.617Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.324,
+      "mfe_r": 6.587,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 4.92,
+      "exit": 0.15072,
+      "closed_at": "2026-12-03T22:48:08+00:00",
+      "horizon_h": 72
     },
     {
       "label": "LDO",
