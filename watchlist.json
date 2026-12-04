@@ -8,11 +8,11 @@
       "exchange": "binance_spot",
       "enabled": true,
       "levels": {
-        "breakout_above": 6.3437,
-        "resistance": 6.25,
-        "rejection_below": 4.5096,
-        "support_strong": 4.8341,
-        "support_extreme": 4.8305
+        "breakout_above": 6.1164,
+        "resistance": 6.026,
+        "rejection_below": 4.3073,
+        "support_strong": 4.5383,
+        "support_extreme": 4.6392
       },
       "alerts": {
         "price_breakout": true,
@@ -25,11 +25,11 @@
       "exchange": "gateio_futures",
       "enabled": true,
       "levels": {
-        "breakout_above": 732.83,
-        "resistance": 722.0,
-        "rejection_below": 703.1,
-        "support_strong": 694.6743,
-        "support_extreme": 689.6512
+        "breakout_above": 717.402,
+        "resistance": 706.8,
+        "rejection_below": 661.58,
+        "support_strong": 699.398,
+        "support_extreme": 696.2999
       },
       "alerts": {
         "price_breakout": true,
@@ -61,9 +61,9 @@
       "levels": {
         "breakout_above": 0.069,
         "resistance": 0.068,
-        "rejection_below": 0.0594,
-        "support_strong": 0.0627,
-        "support_extreme": 0.0629
+        "rejection_below": 0.0568,
+        "support_strong": 0.0609,
+        "support_extreme": 0.0616
       },
       "alerts": {
         "price_breakout": true,
