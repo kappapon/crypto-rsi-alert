@@ -39909,8 +39909,8 @@
       "funding": 0.0,
       "id": "UNIUSDT:rejection:2026-11-26T08:23:39.194908+00:00",
       "status": "pending",
-      "repeats": 4,
-      "last_repeat": "2026-12-04T08:23:29.014035+00:00"
+      "repeats": 5,
+      "last_repeat": "2026-12-04T16:24:02.185510+00:00"
     },
     {
       "symbol": "UNIUSDT",
@@ -39973,8 +39973,8 @@
       "funding": 0.005,
       "id": "TAKE_USDT:support_break:2026-11-30T04:24:15.891841+00:00",
       "status": "pending",
-      "repeats": 6,
-      "last_repeat": "2026-12-04T08:23:31.074512+00:00"
+      "repeats": 7,
+      "last_repeat": "2026-12-04T16:24:04.341952+00:00"
     },
     {
       "symbol": "TMO_USDT",
@@ -39998,7 +39998,8 @@
       "funding": 0.0,
       "id": "TMO_USDT:support_break:2026-12-04T00:23:30.257544+00:00",
       "status": "pending",
-      "repeats": 1
+      "repeats": 2,
+      "last_repeat": "2026-12-04T16:24:03.019594+00:00"
     }
   ]
 }
