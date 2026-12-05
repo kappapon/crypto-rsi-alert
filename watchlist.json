@@ -4,23 +4,6 @@
     "enabled": true
   },
   "tickers": {
-    "UNIUSDT": {
-      "exchange": "binance_spot",
-      "enabled": true,
-      "levels": {
-        "breakout_above": 5.7287,
-        "resistance": 5.644,
-        "rejection_below": 3.5122,
-        "support_strong": 4.0889,
-        "support_extreme": 4.3213
-      },
-      "alerts": {
-        "price_breakout": true,
-        "price_rejection": true,
-        "support_break": true,
-        "funding_high": 0.1
-      }
-    },
     "TMO_USDT": {
       "exchange": "gateio_futures",
       "enabled": true,
@@ -47,23 +30,6 @@
         "rejection_below": 0.0031,
         "support_strong": 0.0034,
         "support_extreme": 0.0036
-      },
-      "alerts": {
-        "price_breakout": true,
-        "price_rejection": true,
-        "support_break": true,
-        "funding_high": 0.1
-      }
-    },
-    "TAKE_USDT": {
-      "exchange": "gateio_futures",
-      "enabled": true,
-      "levels": {
-        "breakout_above": 0.069,
-        "resistance": 0.068,
-        "rejection_below": 0.0414,
-        "support_strong": 0.0565,
-        "support_extreme": 0.0591
       },
       "alerts": {
         "price_breakout": true,
