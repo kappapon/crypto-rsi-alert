@@ -21943,6 +21943,19 @@
       "ts": "2026-12-06T07:30:00.000Z",
       "id": "armed:TA_USDT:gate:2026-12-06T07:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "AKE",
+      "p1_high": 0.000483,
+      "p1_rsi": 71.4155455494852,
+      "p2_high": 0.0004861,
+      "p2_rsi": 59.6803911449862,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "AKE_USDT",
+      "ts": "2026-12-06T08:30:00.000Z",
+      "id": "armed:AKE_USDT:gate:2026-12-06T08:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
