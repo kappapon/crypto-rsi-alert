@@ -10946,6 +10946,57 @@
       "symbol": "EULUSDT",
       "tau": 0.35,
       "tp": 0.8172939806670776
+    },
+    {
+      "atr": 0.00017610674959699882,
+      "breadth": 3,
+      "entry": 0.001705,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-06T00:25:38+00:00",
+      "prob": 0.434,
+      "pump_pct": 1.7699,
+      "sl": 0.0018811067495969986,
+      "stage": "early",
+      "stage_frac": 0.2684,
+      "status": "open",
+      "symbol": "CKBUSDT",
+      "tau": 0.35,
+      "tp": 0.0013527865008060023
+    },
+    {
+      "atr": 0.01052221054886537,
+      "breadth": 3,
+      "entry": 0.1282,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-06T00:25:38+00:00",
+      "prob": 0.395,
+      "pump_pct": 0.9668,
+      "sl": 0.13872221054886538,
+      "stage": "pre",
+      "stage_frac": 0.1181,
+      "status": "open",
+      "symbol": "ALGOUSDT",
+      "tau": 0.35,
+      "tp": 0.10715557890226926
+    },
+    {
+      "atr": 0.0066425725985228366,
+      "breadth": 3,
+      "entry": 0.06229,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-06T00:25:38+00:00",
+      "prob": 0.391,
+      "pump_pct": 1.6154,
+      "sl": 0.06893257259852284,
+      "stage": "pre",
+      "stage_frac": 0.0433,
+      "status": "open",
+      "symbol": "STRKUSDT",
+      "tau": 0.35,
+      "tp": 0.04900485480295433
     }
   ]
 }
