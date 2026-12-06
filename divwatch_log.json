@@ -22063,6 +22063,19 @@
       "ts": "2026-12-06T13:30:00.000Z",
       "id": "armed:JST_USDT:gate:2026-12-06T13:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "LDO",
+      "p1_high": 0.197,
+      "p1_rsi": 71.0446923327354,
+      "p2_high": 0.2003,
+      "p2_rsi": 67.6583224398351,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-06T14:00:00.000Z",
+      "id": "armed:LDO_USDT:gate:2026-12-06T14:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
