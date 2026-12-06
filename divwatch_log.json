@@ -21903,6 +21903,19 @@
       "ts": "2026-12-05T14:30:00.000Z",
       "id": "armed:JST_USDT:gate:2026-12-05T14:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "AKE",
+      "p1_high": 0.0004509,
+      "p1_rsi": 65.9514734739871,
+      "p2_high": 0.0004513,
+      "p2_rsi": 57.5321552785029,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "AKE_USDT",
+      "ts": "2026-12-06T04:30:00.000Z",
+      "id": "armed:AKE_USDT:gate:2026-12-06T04:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
