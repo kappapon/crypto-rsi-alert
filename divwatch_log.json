@@ -22181,6 +22181,19 @@
       "ts": "2026-12-07T03:30:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-07T03:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_low": 0.09255,
+      "p1_rsi": 29.7758384049192,
+      "p2_low": 0.09169,
+      "p2_rsi": 35.0316255984886,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-07T03:45:00.000Z",
+      "id": "flip:TA_USDT:gate:2026-12-07T03:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
