@@ -22301,6 +22301,19 @@
       "ts": "2026-12-07T16:02:34.687Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-07T10:02:33.021Z",
       "status": "pending"
+    },
+    {
+      "label": "LDO",
+      "p1_low": 0.1995,
+      "p1_rsi": 28.9756913115156,
+      "p2_low": 0.1965,
+      "p2_rsi": 37.4631219743542,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-07T17:00:00.000Z",
+      "id": "flip:LDO_USDT:gate:2026-12-07T17:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
