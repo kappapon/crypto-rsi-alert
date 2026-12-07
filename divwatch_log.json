@@ -22247,6 +22247,19 @@
       "ts": "2026-12-07T08:02:29.154Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-07T04:17:30.644Z",
       "status": "pending"
+    },
+    {
+      "label": "BANK",
+      "p1_high": 0.01112,
+      "p1_rsi": 65.608381702737,
+      "p2_high": 0.01125,
+      "p2_rsi": 65.5305628872639,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-07T09:15:00.000Z",
+      "id": "armed:BANK_USDT:gate:2026-12-07T09:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
