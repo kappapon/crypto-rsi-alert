@@ -25586,6 +25586,25 @@
       "symbol": "DODOUSDT",
       "tau": 0.35,
       "tp": 0.03308015660265738
+    },
+    {
+      "atr": 0.007473103127199777,
+      "blocked_at": "2026-12-07T00:25:20+00:00",
+      "blocked_by": "2026-12-06T04:00:00+00:00",
+      "breadth": 1,
+      "entry": 0.05577,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.387,
+      "pump_pct": 1.9751,
+      "rule": "cooldown",
+      "sl": 0.06324310312719977,
+      "stage": "early",
+      "stage_frac": 0.3524,
+      "status": "blocked",
+      "symbol": "STRKUSDT",
+      "tau": 0.35,
+      "tp": 0.04082379374560045
     }
   ]
 }
