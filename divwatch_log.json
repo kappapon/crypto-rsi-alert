@@ -22327,6 +22327,20 @@
       "ts": "2026-12-07T22:00:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-07T22:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.126,
+      "armed_ts": "2026-12-07T22:48:00.195Z",
+      "entry": 0.1251,
+      "label": "KAITO",
+      "peak_high": 0.1266,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.127935714285714,
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-07T23:03:00.026Z",
+      "id": "confirmed:KAITO_USDT:gate:2026-12-07T22:48:00.195Z",
+      "status": "pending"
     }
   ]
 }
