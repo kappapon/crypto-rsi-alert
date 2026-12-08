@@ -40043,6 +40043,18 @@
       "id": "TMO_USDT:resistance_test:2026-12-07T16:23:46.055606+00:00",
       "status": "pending",
       "repeats": 1
+    },
+    {
+      "symbol": "TMO_USDT",
+      "exchange": "gateio_futures",
+      "type": "support_break",
+      "direction": "short",
+      "ts": "2026-12-08T12:24:14.845383+00:00",
+      "price": 705.4,
+      "funding": 0.0,
+      "id": "TMO_USDT:support_break:2026-12-08T12:24:14.845383+00:00",
+      "status": "pending",
+      "repeats": 1
     }
   ]
 }
