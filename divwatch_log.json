@@ -22038,7 +22038,15 @@
       "symbol": "AKE_USDT",
       "ts": "2026-12-06T11:17:27.077Z",
       "id": "confirmed:AKE_USDT:gate:2026-12-06T09:17:28.058Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.219,
+      "stopped": true,
+      "stop_ts": "2026-12-07T15:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000575682142857143,
+      "closed_at": "2026-12-07T15:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "AKE",
@@ -22126,7 +22134,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-06T17:02:34.312Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-06T09:17:34.582Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.18,
+      "stopped": true,
+      "stop_ts": "2026-12-07T02:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 4.79228571428571,
+      "closed_at": "2026-12-07T02:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.2003,
@@ -22140,7 +22156,15 @@
       "symbol": "LDO_USDT",
       "ts": "2026-12-06T17:32:29.722Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-06T14:47:29.485Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.547,
+      "stopped": true,
+      "stop_ts": "2026-12-07T05:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.206392857142857,
+      "closed_at": "2026-12-07T05:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.09518,
@@ -22246,7 +22270,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-07T08:02:29.154Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-07T04:17:30.644Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-07T09:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000872285714285714,
+      "closed_at": "2026-12-07T09:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BANK",
@@ -22286,7 +22318,15 @@
       "symbol": "AKE_USDT",
       "ts": "2026-12-07T14:17:27.910Z",
       "id": "confirmed:AKE_USDT:gate:2026-12-07T11:02:28.091Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.25,
+      "stopped": true,
+      "stop_ts": "2026-12-07T15:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000552435714285714,
+      "closed_at": "2026-12-07T15:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.01125,
@@ -22340,7 +22380,15 @@
       "symbol": "KAITO_USDT",
       "ts": "2026-12-07T23:03:00.026Z",
       "id": "confirmed:KAITO_USDT:gate:2026-12-07T22:48:00.195Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-07T23:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.127935714285714,
+      "closed_at": "2026-12-07T23:15:00+00:00",
+      "horizon_h": 72
     }
   ]
 }
