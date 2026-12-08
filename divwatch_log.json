@@ -22469,6 +22469,20 @@
       "ts": "2026-12-08T13:00:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-08T13:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.000908,
+      "armed_ts": "2026-12-08T13:48:03.016Z",
+      "entry": 0.000907,
+      "label": "TAC",
+      "peak_high": 0.000922,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.000925642857142857,
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-08T15:03:02.483Z",
+      "id": "confirmed:TAC_USDT:gate:2026-12-08T13:48:03.016Z",
+      "status": "pending"
     }
   ]
 }
