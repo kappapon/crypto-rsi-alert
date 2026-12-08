@@ -22402,6 +22402,20 @@
       "ts": "2026-12-08T03:45:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-08T03:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.006572,
+      "armed_ts": "2026-12-08T04:33:06.073Z",
+      "entry": 0.006565,
+      "label": "BULLA",
+      "peak_high": 0.006636,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.00669003571428571,
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-08T05:33:06.542Z",
+      "id": "confirmed:BULLA_USDT:gate:2026-12-08T04:33:06.073Z",
+      "status": "pending"
     }
   ]
 }
