@@ -11009,6 +11009,23 @@
       "symbol": "STRKUSDT",
       "tau": 0.35,
       "tp": 0.04900485480295433
+    },
+    {
+      "atr": 0.007394297252236425,
+      "breadth": 1,
+      "entry": 0.08825,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-09T00:25:27+00:00",
+      "prob": 0.398,
+      "pump_pct": 2.136,
+      "sl": 0.09564429725223642,
+      "stage": "pre",
+      "stage_frac": 0.091,
+      "status": "open",
+      "symbol": "EDENUSDT",
+      "tau": 0.35,
+      "tp": 0.07346140549552714
     }
   ]
 }
