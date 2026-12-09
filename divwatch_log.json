@@ -22581,6 +22581,19 @@
       "ts": "2026-12-09T14:45:00.000Z",
       "id": "armed:LDO_USDT:gate:2026-12-09T14:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "PROM",
+      "p1_high": 5.01,
+      "p1_rsi": 69.4419005328967,
+      "p2_high": 5.095,
+      "p2_rsi": 67.1563886058207,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-09T15:00:00.000Z",
+      "id": "armed:PROM_USDT:gate:2026-12-09T15:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
