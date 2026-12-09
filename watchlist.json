@@ -8,11 +8,11 @@
       "exchange": "gateio_futures",
       "enabled": true,
       "levels": {
-        "breakout_above": 724.71,
-        "resistance": 714.0,
-        "rejection_below": 678.3,
-        "support_strong": 710.9638,
-        "support_extreme": 707.1508
+        "breakout_above": 730.8,
+        "resistance": 720.0,
+        "rejection_below": 678.015,
+        "support_strong": 713.2484,
+        "support_extreme": 710.9507
       },
       "alerts": {
         "price_breakout": true,
