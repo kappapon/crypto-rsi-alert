@@ -11013,19 +11013,40 @@
     {
       "atr": 0.007394297252236425,
       "breadth": 1,
+      "closed_at": "2026-12-09T04:00:00+00:00",
       "entry": 0.08825,
       "entry_is_live": true,
       "exchange": "binance_spot",
+      "exit": 0.09564429725223642,
       "opened_at": "2026-12-09T00:25:27+00:00",
       "prob": 0.398,
       "pump_pct": 2.136,
+      "r": -1.0,
+      "r_net": -1.036,
       "sl": 0.09564429725223642,
       "stage": "pre",
       "stage_frac": 0.091,
-      "status": "open",
+      "status": "closed_sl",
       "symbol": "EDENUSDT",
       "tau": 0.35,
       "tp": 0.07346140549552714
+    },
+    {
+      "atr": 0.00046503842273092695,
+      "breadth": 2,
+      "entry": 0.004552,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-10T00:25:58+00:00",
+      "prob": 0.35,
+      "pump_pct": 2.6014,
+      "sl": 0.005017038422730926,
+      "stage": "early",
+      "stage_frac": 0.3341,
+      "status": "open",
+      "symbol": "IOTXUSDT",
+      "tau": 0.35,
+      "tp": 0.0036219231545381457
     }
   ]
 }

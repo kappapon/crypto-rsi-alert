@@ -25628,6 +25628,25 @@
       "symbol": "CKBUSDT",
       "tau": 0.35,
       "tp": 0.0010972750950827264
+    },
+    {
+      "atr": 0.01166541887707668,
+      "blocked_at": "2026-12-10T00:25:57+00:00",
+      "blocked_by": "2026-12-09T04:00:00+00:00",
+      "breadth": 2,
+      "entry": 0.10412,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.368,
+      "pump_pct": 3.909,
+      "rule": "cooldown",
+      "sl": 0.11578541887707669,
+      "stage": "early",
+      "stage_frac": 0.368,
+      "status": "blocked",
+      "symbol": "EDENUSDT",
+      "tau": 0.35,
+      "tp": 0.08078916224584665
     }
   ]
 }
