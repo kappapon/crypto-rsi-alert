@@ -22676,6 +22676,19 @@
       "ts": "2026-12-10T15:00:00.000Z",
       "id": "flip:TA_USDT:gate:2026-12-10T15:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_low": 0.01062,
+      "p1_rsi": 31.8372192653283,
+      "p2_low": 0.0106,
+      "p2_rsi": 39.3183340724354,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-10T15:00:00.000Z",
+      "id": "flip:BANK_USDT:gate:2026-12-10T15:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
