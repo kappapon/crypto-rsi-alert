@@ -22824,6 +22824,19 @@
       "ts": "2026-12-11T14:17:49.480Z",
       "id": "confirmed:JST_USDT:gate:2026-12-11T11:47:48.922Z",
       "status": "pending"
+    },
+    {
+      "label": "PROM",
+      "p1_high": 5.031,
+      "p1_rsi": 68.6361106600136,
+      "p2_high": 5.033,
+      "p2_rsi": 64.9011486053626,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-11T15:30:00.000Z",
+      "id": "armed:PROM_USDT:gate:2026-12-11T15:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
