@@ -22890,6 +22890,19 @@
       "ts": "2026-12-11T18:00:00.000Z",
       "id": "armed:AKE_USDT:gate:2026-12-11T18:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_low": 0.08268,
+      "p1_rsi": 31.5800024494726,
+      "p2_low": 0.08206,
+      "p2_rsi": 39.3451714901016,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-11T18:45:00.000Z",
+      "id": "flip:TA_USDT:gate:2026-12-11T18:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
