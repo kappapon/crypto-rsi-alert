@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T00:26:13+00:00",
+  "updated": "2026-12-11T00:26:07+00:00",
   "overall": {
-    "n": 2148,
-    "hit_rate": 0.368,
-    "avg_r": -0.067,
-    "pending": 6
+    "n": 2150,
+    "hit_rate": 0.369,
+    "avg_r": -0.065,
+    "pending": 4
   },
   "per_type": {
     "breakout": {
@@ -35,20 +35,20 @@
       "expiry": 174
     },
     "resistance_test": {
-      "n": 290,
-      "hit_rate": 0.348,
-      "avg_r": -0.017,
-      "sum_r": -4.99,
-      "tp": 84,
+      "n": 291,
+      "hit_rate": 0.351,
+      "avg_r": -0.01,
+      "sum_r": -2.99,
+      "tp": 85,
       "sl": 183,
       "expiry": 23
     },
     "support_break": {
-      "n": 875,
-      "hit_rate": 0.383,
-      "avg_r": -0.057,
-      "sum_r": -49.45,
-      "tp": 168,
+      "n": 876,
+      "hit_rate": 0.384,
+      "avg_r": -0.054,
+      "sum_r": -47.45,
+      "tp": 169,
       "sl": 492,
       "expiry": 215
     }

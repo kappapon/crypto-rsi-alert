@@ -11047,6 +11047,23 @@
       "symbol": "IOTXUSDT",
       "tau": 0.35,
       "tp": 0.0036219231545381457
+    },
+    {
+      "atr": 0.003990136378730763,
+      "breadth": 3,
+      "entry": 0.03846,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-11T00:25:52+00:00",
+      "prob": 0.402,
+      "pump_pct": 1.7773,
+      "sl": 0.04245013637873076,
+      "stage": "mid",
+      "stage_frac": 0.3986,
+      "status": "open",
+      "symbol": "SHELLUSDT",
+      "tau": 0.35,
+      "tp": 0.030479727242538474
     }
   ]
 }
