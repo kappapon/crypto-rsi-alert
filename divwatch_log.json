@@ -22729,6 +22729,19 @@
       "ts": "2026-12-11T09:30:00.000Z",
       "id": "armed:PROM_USDT:gate:2026-12-11T09:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_high": 0.08535,
+      "p1_rsi": 68.8734479576843,
+      "p2_high": 0.08575,
+      "p2_rsi": 63.5031069945358,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-11T09:45:00.000Z",
+      "id": "armed:TA_USDT:gate:2026-12-11T09:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
