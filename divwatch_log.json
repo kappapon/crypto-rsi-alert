@@ -22768,6 +22768,20 @@
       "ts": "2026-12-11T11:15:00.000Z",
       "id": "armed:AKE_USDT:gate:2026-12-11T11:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.0005953,
+      "armed_ts": "2026-12-11T12:02:43.030Z",
+      "entry": 0.0005856,
+      "label": "AKE",
+      "peak_high": 0.0005962,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.000602635714285714,
+      "symbol": "AKE_USDT",
+      "ts": "2026-12-11T12:47:43.755Z",
+      "id": "confirmed:AKE_USDT:gate:2026-12-11T12:02:43.030Z",
+      "status": "pending"
     }
   ]
 }
