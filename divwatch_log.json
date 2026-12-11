@@ -22782,6 +22782,20 @@
       "ts": "2026-12-11T12:47:43.755Z",
       "id": "confirmed:AKE_USDT:gate:2026-12-11T12:02:43.030Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 4.991,
+      "armed_ts": "2026-12-11T10:17:47.027Z",
+      "entry": 4.98,
+      "label": "PROM",
+      "peak_high": 5.01,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 5.03496428571429,
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-11T12:47:49.970Z",
+      "id": "confirmed:PROM_USDT:gate:2026-12-11T10:17:47.027Z",
+      "status": "pending"
     }
   ]
 }
