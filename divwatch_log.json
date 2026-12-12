@@ -23017,6 +23017,19 @@
       "ts": "2026-12-12T11:30:00.000Z",
       "id": "flip:PROM_USDT:gate:2026-12-12T11:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.15174,
+      "p1_rsi": 72.1514874310691,
+      "p2_high": 0.1519,
+      "p2_rsi": 60.5605843896821,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-12T12:15:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-12-12T12:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
