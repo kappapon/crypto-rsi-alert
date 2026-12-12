@@ -23004,6 +23004,19 @@
       "ts": "2026-12-12T10:32:43.990Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-12T10:17:44.154Z",
       "status": "pending"
+    },
+    {
+      "label": "PROM",
+      "p1_low": 4.871,
+      "p1_rsi": 31.8617912834726,
+      "p2_low": 4.87,
+      "p2_rsi": 37.4467959244847,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-12T11:30:00.000Z",
+      "id": "flip:PROM_USDT:gate:2026-12-12T11:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
