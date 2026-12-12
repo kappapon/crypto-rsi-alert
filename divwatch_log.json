@@ -22990,6 +22990,20 @@
       "ts": "2026-12-12T09:30:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-12T09:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.000997,
+      "armed_ts": "2026-12-12T10:17:44.154Z",
+      "entry": 0.000989,
+      "label": "TAC",
+      "peak_high": 0.000998,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.00100096428571429,
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-12T10:32:43.990Z",
+      "id": "confirmed:TAC_USDT:gate:2026-12-12T10:17:44.154Z",
+      "status": "pending"
     }
   ]
 }
