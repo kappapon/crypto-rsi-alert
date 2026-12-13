@@ -23003,7 +23003,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-12T10:32:43.990Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-12T10:17:44.154Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.504,
+      "stopped": true,
+      "stop_ts": "2026-12-12T16:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.00100096428571429,
+      "closed_at": "2026-12-12T16:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "PROM",
@@ -23043,7 +23051,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-12T14:17:49.513Z",
       "id": "confirmed:JST_USDT:gate:2026-12-12T13:02:47.816Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.107,
+      "stopped": true,
+      "stop_ts": "2026-12-12T15:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.152603928571429,
+      "closed_at": "2026-12-12T15:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TA",
