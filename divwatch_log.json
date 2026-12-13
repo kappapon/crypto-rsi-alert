@@ -23140,6 +23140,19 @@
       "ts": "2026-12-13T14:02:44.094Z",
       "id": "confirmed:JST_USDT:gate:2026-12-13T11:02:42.706Z",
       "status": "pending"
+    },
+    {
+      "label": "TAC",
+      "p1_low": 0.000961,
+      "p1_rsi": 11.0219619700197,
+      "p2_low": 0.000954,
+      "p2_rsi": 21.2852410640332,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-13T14:15:00.000Z",
+      "id": "flip:TAC_USDT:gate:2026-12-13T14:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
