@@ -23227,6 +23227,20 @@
       "ts": "2026-12-14T07:02:43.785Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-14T03:32:42.013Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.1887,
+      "armed_ts": "2026-12-14T02:17:36.733Z",
+      "entry": 0.1885,
+      "label": "LDO",
+      "peak_high": 0.1915,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.19185,
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-14T07:32:37.613Z",
+      "id": "confirmed:LDO_USDT:gate:2026-12-14T02:17:36.733Z",
+      "status": "pending"
     }
   ]
 }
