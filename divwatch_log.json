@@ -23213,6 +23213,20 @@
       "ts": "2026-12-14T05:30:00.000Z",
       "id": "armed:TA_USDT:gate:2026-12-14T05:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.0106,
+      "armed_ts": "2026-12-14T03:32:42.013Z",
+      "entry": 0.01055,
+      "label": "BANK",
+      "peak_high": 0.01078,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0108089285714286,
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-14T07:02:43.785Z",
+      "id": "confirmed:BANK_USDT:gate:2026-12-14T03:32:42.013Z",
+      "status": "pending"
     }
   ]
 }
