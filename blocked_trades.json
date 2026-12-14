@@ -25693,6 +25693,25 @@
       "symbol": "EDENUSDT",
       "tau": 0.35,
       "tp": 0.09078850779971473
+    },
+    {
+      "atr": 0.9443530284730617,
+      "blocked_at": "2026-12-14T00:25:25+00:00",
+      "blocked_by": "2026-12-12T00:25:39+00:00",
+      "breadth": 1,
+      "entry": 10.56,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.454,
+      "pump_pct": 9.1724,
+      "rule": "concurrent",
+      "sl": 11.504353028473062,
+      "stage": "pre",
+      "stage_frac": 0.1165,
+      "status": "blocked",
+      "symbol": "CYPHBUSDT",
+      "tau": 0.35,
+      "tp": 8.671293943053877
     }
   ]
 }
