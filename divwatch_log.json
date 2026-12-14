@@ -23174,6 +23174,19 @@
       "ts": "2026-12-14T01:30:00.000Z",
       "id": "armed:LDO_USDT:gate:2026-12-14T01:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_high": 0.01053,
+      "p1_rsi": 77.1034916935197,
+      "p2_high": 0.0106,
+      "p2_rsi": 65.8485452980238,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-14T02:45:00.000Z",
+      "id": "armed:BANK_USDT:gate:2026-12-14T02:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
