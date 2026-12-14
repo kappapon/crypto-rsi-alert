@@ -23294,6 +23294,19 @@
       "ts": "2026-12-14T16:45:00.000Z",
       "id": "flip:LDO_USDT:gate:2026-12-14T16:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_low": 0.01025,
+      "p1_rsi": 29.0242428368307,
+      "p2_low": 0.01011,
+      "p2_rsi": 39.9374910072426,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-14T16:45:00.000Z",
+      "id": "flip:BANK_USDT:gate:2026-12-14T16:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
