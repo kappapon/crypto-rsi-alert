@@ -23241,6 +23241,19 @@
       "ts": "2026-12-14T07:32:37.613Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-14T02:17:36.733Z",
       "status": "pending"
+    },
+    {
+      "label": "KAITO",
+      "p1_high": 0.1147,
+      "p1_rsi": 73.6360219809656,
+      "p2_high": 0.1158,
+      "p2_rsi": 71.8359116111507,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-14T07:00:00.000Z",
+      "id": "armed:KAITO_USDT:gate:2026-12-14T07:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
