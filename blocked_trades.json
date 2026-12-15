@@ -25712,6 +25712,25 @@
       "symbol": "CYPHBUSDT",
       "tau": 0.35,
       "tp": 8.671293943053877
+    },
+    {
+      "atr": 2.1221089610128695e-08,
+      "blocked_at": "2026-12-15T00:26:15+00:00",
+      "blocked_by": "2026-12-12T00:25:39+00:00",
+      "breadth": 2,
+      "entry": 3.8e-07,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.43,
+      "pump_pct": 0.5,
+      "rule": "concurrent",
+      "sl": 4.012210896101287e-07,
+      "stage": "pre",
+      "stage_frac": 0.0769,
+      "status": "blocked",
+      "symbol": "BTTCUSDT",
+      "tau": 0.35,
+      "tp": 3.3755782077974263e-07
     }
   ]
 }

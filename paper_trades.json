@@ -11106,6 +11106,23 @@
       "symbol": "BTTCUSDT",
       "tau": 0.35,
       "tp": 3.286065818022821e-07
+    },
+    {
+      "atr": 0.00535683192193173,
+      "breadth": 2,
+      "entry": 0.03705,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-15T00:26:15+00:00",
+      "prob": 0.365,
+      "pump_pct": 1.7773,
+      "sl": 0.04240683192193173,
+      "stage": "mid",
+      "stage_frac": 0.4413,
+      "status": "open",
+      "symbol": "SHELLUSDT",
+      "tau": 0.35,
+      "tp": 0.02633633615613654
     }
   ]
 }
