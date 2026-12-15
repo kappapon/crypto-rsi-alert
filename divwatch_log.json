@@ -22819,7 +22819,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-11T12:47:49.970Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-11T10:17:47.027Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.964,
+      "mfe_r": 10.534,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 10.188,
+      "exit": 4.42,
+      "closed_at": "2026-12-14T12:47:49+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.08575,
