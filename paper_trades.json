@@ -11123,6 +11123,23 @@
       "symbol": "SHELLUSDT",
       "tau": 0.35,
       "tp": 0.02633633615613654
+    },
+    {
+      "atr": 0.02205950997390258,
+      "breadth": 2,
+      "entry": 0.3014,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-16T00:26:51+00:00",
+      "prob": 0.398,
+      "pump_pct": 1.2512,
+      "sl": 0.3234595099739026,
+      "stage": "pre",
+      "stage_frac": 0.1414,
+      "status": "open",
+      "symbol": "FRAXUSDT",
+      "tau": 0.35,
+      "tp": 0.25728098005219485
     }
   ]
 }

@@ -25731,6 +25731,25 @@
       "symbol": "BTTCUSDT",
       "tau": 0.35,
       "tp": 3.3755782077974263e-07
+    },
+    {
+      "atr": 2.113386892369093e-08,
+      "blocked_at": "2026-12-16T00:26:51+00:00",
+      "blocked_by": "2026-12-12T00:25:39+00:00",
+      "breadth": 2,
+      "entry": 3.8e-07,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.419,
+      "pump_pct": 0.5,
+      "rule": "concurrent",
+      "sl": 4.0113386892369096e-07,
+      "stage": "pre",
+      "stage_frac": 0.0769,
+      "status": "blocked",
+      "symbol": "BTTCUSDT",
+      "tau": 0.35,
+      "tp": 3.377322621526182e-07
     }
   ]
 }
