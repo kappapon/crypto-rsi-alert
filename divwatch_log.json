@@ -23640,6 +23640,20 @@
       "ts": "2026-12-17T17:30:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-17T17:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.16211,
+      "armed_ts": "2026-12-17T15:32:48.952Z",
+      "entry": 0.16201,
+      "label": "JST",
+      "peak_high": 0.16254,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.162643214285714,
+      "symbol": "JST_USDT",
+      "ts": "2026-12-17T19:47:44.214Z",
+      "id": "confirmed:JST_USDT:gate:2026-12-17T15:32:48.952Z",
+      "status": "pending"
     }
   ]
 }
