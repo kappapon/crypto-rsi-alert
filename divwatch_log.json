@@ -23450,7 +23450,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-16T04:17:42.304Z",
       "id": "confirmed:JST_USDT:gate:2026-12-16T01:17:43.708Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.757,
+      "stopped": true,
+      "stop_ts": "2026-12-16T07:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.159181785714286,
+      "closed_at": "2026-12-16T07:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.1866,
@@ -23491,7 +23499,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-16T08:17:43.281Z",
       "id": "confirmed:JST_USDT:gate:2026-12-16T04:47:44.063Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 3.106,
+      "stopped": true,
+      "stop_ts": "2026-12-16T13:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.159637142857143,
+      "closed_at": "2026-12-16T13:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TA",
