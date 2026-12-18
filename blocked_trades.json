@@ -25760,16 +25760,20 @@
       "blocked_at": "2026-12-17T00:25:04+00:00",
       "blocked_by": "2026-12-16T04:00:00+00:00",
       "breadth": 2,
+      "closed_at": "2026-12-17T04:00:00+00:00",
       "entry": 0.2839,
       "entry_is_live": true,
       "exchange": "binance_spot",
+      "exit": 0.3129124021186238,
       "prob": 0.451,
       "pump_pct": 1.627,
+      "r": -1.0,
+      "r_net": -1.029,
       "rule": "cooldown",
       "sl": 0.3129124021186238,
       "stage": "mid",
       "stage_frac": 0.4137,
-      "status": "blocked",
+      "status": "cf_sl",
       "symbol": "FRAXUSDT",
       "tau": 0.35,
       "tp": 0.22587519576275233
@@ -25792,6 +25796,25 @@
       "symbol": "BTTCUSDT",
       "tau": 0.35,
       "tp": 3.3789424342743114e-07
+    },
+    {
+      "atr": 0.035661516253007834,
+      "blocked_at": "2026-12-18T00:26:49+00:00",
+      "blocked_by": "2026-12-16T04:00:00+00:00",
+      "breadth": 1,
+      "entry": 0.3325,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.439,
+      "pump_pct": 1.629,
+      "rule": "cooldown",
+      "sl": 0.36816151625300786,
+      "stage": "pre",
+      "stage_frac": 0.2091,
+      "status": "blocked",
+      "symbol": "FRAXUSDT",
+      "tau": 0.35,
+      "tp": 0.26117696749398434
     }
   ]
 }
