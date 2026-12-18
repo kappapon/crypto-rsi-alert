@@ -23801,6 +23801,19 @@
       "ts": "2026-12-18T11:45:00.000Z",
       "id": "flip:KAITO_USDT:gate:2026-12-18T11:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_low": 0.01151,
+      "p1_rsi": 31.1621029201013,
+      "p2_low": 0.01144,
+      "p2_rsi": 33.3803891297049,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-18T13:30:00.000Z",
+      "id": "flip:BANK_USDT:gate:2026-12-18T13:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
