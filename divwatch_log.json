@@ -23827,6 +23827,19 @@
       "ts": "2026-12-18T18:00:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-18T18:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "LDO",
+      "p1_high": 0.2138,
+      "p1_rsi": 67.4484087230384,
+      "p2_high": 0.2146,
+      "p2_rsi": 65.6653702491186,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-18T21:45:00.000Z",
+      "id": "armed:LDO_USDT:gate:2026-12-18T21:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
