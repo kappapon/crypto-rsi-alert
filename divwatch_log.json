@@ -23953,6 +23953,19 @@
       "ts": "2026-12-19T08:48:02.213Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-19T03:48:02.314Z",
       "status": "pending"
+    },
+    {
+      "label": "LDO",
+      "p1_high": 0.226,
+      "p1_rsi": 66.583258431884,
+      "p2_high": 0.2277,
+      "p2_rsi": 63.2808036917906,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-19T09:15:00.000Z",
+      "id": "armed:LDO_USDT:gate:2026-12-19T09:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
