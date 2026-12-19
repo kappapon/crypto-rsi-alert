@@ -11144,6 +11144,40 @@
       "symbol": "FRAXUSDT",
       "tau": 0.35,
       "tp": 0.25728098005219485
+    },
+    {
+      "atr": 0.03869341453936997,
+      "breadth": 2,
+      "entry": 0.27271,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-19T00:27:02+00:00",
+      "prob": 0.407,
+      "pump_pct": 5.2698,
+      "sl": 0.31140341453937,
+      "stage": "early",
+      "stage_frac": 0.3683,
+      "status": "open",
+      "symbol": "INITUSDT",
+      "tau": 0.35,
+      "tp": 0.19532317092126006
+    },
+    {
+      "atr": 7.888076065856666,
+      "breadth": 2,
+      "entry": 205.05,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-19T00:27:02+00:00",
+      "prob": 0.356,
+      "pump_pct": 0.4466,
+      "sl": 212.93807606585668,
+      "stage": "pre",
+      "stage_frac": 0.0185,
+      "status": "open",
+      "symbol": "PLTRBUSDT",
+      "tau": 0.35,
+      "tp": 189.27384786828668
     }
   ]
 }
