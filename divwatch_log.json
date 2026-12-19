@@ -23926,6 +23926,19 @@
       "ts": "2026-12-19T02:30:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-19T02:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "LDO",
+      "p1_high": 0.2204,
+      "p1_rsi": 80.1670099629091,
+      "p2_high": 0.226,
+      "p2_rsi": 66.5797397825543,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-19T03:00:00.000Z",
+      "id": "armed:LDO_USDT:gate:2026-12-19T03:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
