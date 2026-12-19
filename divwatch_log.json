@@ -23886,6 +23886,20 @@
       "ts": "2026-12-19T00:33:02.376Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-18T22:33:02.468Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.000917,
+      "armed_ts": "2026-12-18T18:47:39.180Z",
+      "entry": 0.000914,
+      "label": "TAC",
+      "peak_high": 0.000922,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.000924071428571429,
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-19T02:33:03.276Z",
+      "id": "confirmed:TAC_USDT:gate:2026-12-18T18:47:39.180Z",
+      "status": "pending"
     }
   ]
 }
