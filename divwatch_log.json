@@ -23913,6 +23913,19 @@
       "ts": "2026-12-19T01:45:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-19T01:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "KAITO",
+      "p1_high": 0.1137,
+      "p1_rsi": 68.1313219181658,
+      "p2_high": 0.1144,
+      "p2_rsi": 66.7806912541291,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-19T02:30:00.000Z",
+      "id": "armed:KAITO_USDT:gate:2026-12-19T02:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
