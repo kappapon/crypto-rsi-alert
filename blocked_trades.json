@@ -25819,6 +25819,44 @@
       "symbol": "FRAXUSDT",
       "tau": 0.35,
       "tp": 0.26117696749398434
+    },
+    {
+      "atr": 1.9563838773675993e-08,
+      "blocked_at": "2026-12-20T00:27:46+00:00",
+      "blocked_by": "2026-12-12T00:25:39+00:00",
+      "breadth": 2,
+      "entry": 3.8e-07,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.382,
+      "pump_pct": 0.5,
+      "rule": "concurrent",
+      "sl": 3.99563838773676e-07,
+      "stage": "pre",
+      "stage_frac": 0.0769,
+      "status": "blocked",
+      "symbol": "BTTCUSDT",
+      "tau": 0.35,
+      "tp": 3.40872322452648e-07
+    },
+    {
+      "atr": 7.382499204009762,
+      "blocked_at": "2026-12-20T00:27:46+00:00",
+      "blocked_by": "2026-12-19T00:27:02+00:00",
+      "breadth": 2,
+      "entry": 205.63,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.353,
+      "pump_pct": 0.4466,
+      "rule": "concurrent",
+      "sl": 213.01249920400977,
+      "stage": "pre",
+      "stage_frac": 0.0094,
+      "status": "blocked",
+      "symbol": "PLTRBUSDT",
+      "tau": 0.35,
+      "tp": 190.86500159198047
     }
   ]
 }
