@@ -23885,7 +23885,15 @@
       "symbol": "LDO_USDT",
       "ts": "2026-12-19T00:33:02.376Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-18T22:33:02.468Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-19T00:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.216196428571429,
+      "closed_at": "2026-12-19T00:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.000917,
@@ -23952,7 +23960,15 @@
       "symbol": "LDO_USDT",
       "ts": "2026-12-19T08:48:02.213Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-19T03:48:02.314Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-19T09:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.226860714285714,
+      "closed_at": "2026-12-19T09:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "LDO",
