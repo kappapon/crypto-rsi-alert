@@ -24055,6 +24055,19 @@
       "ts": "2026-12-20T22:00:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-20T22:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_low": 0.08757,
+      "p1_rsi": 28.500990052315,
+      "p2_low": 0.08721,
+      "p2_rsi": 30.4920481040413,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-21T01:00:00.000Z",
+      "id": "flip:TA_USDT:gate:2026-12-21T01:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
