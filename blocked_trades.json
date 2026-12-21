@@ -25857,6 +25857,25 @@
       "symbol": "PLTRBUSDT",
       "tau": 0.35,
       "tp": 190.86500159198047
+    },
+    {
+      "atr": 0.04692039314874247,
+      "blocked_at": "2026-12-21T00:27:44+00:00",
+      "blocked_by": "2026-12-19T08:00:00+00:00",
+      "breadth": 1,
+      "entry": 0.33707,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.353,
+      "pump_pct": 5.2698,
+      "rule": "cooldown",
+      "sl": 0.38399039314874245,
+      "stage": "pre",
+      "stage_frac": 0.1745,
+      "status": "blocked",
+      "symbol": "INITUSDT",
+      "tau": 0.35,
+      "tp": 0.24322921370251505
     }
   ]
 }
