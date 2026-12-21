@@ -24081,6 +24081,20 @@
       "ts": "2026-12-21T13:00:00.000Z",
       "id": "armed:JST_USDT:gate:2026-12-21T13:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.16146,
+      "armed_ts": "2026-12-21T13:48:06.574Z",
+      "entry": 0.16049,
+      "label": "JST",
+      "peak_high": 0.16176,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.162013214285714,
+      "symbol": "JST_USDT",
+      "ts": "2026-12-21T15:48:07.574Z",
+      "id": "confirmed:JST_USDT:gate:2026-12-21T13:48:06.574Z",
+      "status": "pending"
     }
   ]
 }
