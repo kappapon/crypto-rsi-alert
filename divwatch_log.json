@@ -23744,7 +23744,15 @@
       "symbol": "TA_USDT",
       "ts": "2026-12-17T21:02:38.180Z",
       "id": "confirmed:TA_USDT:gate:2026-12-17T16:32:52.981Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.759,
+      "mfe_r": 4.101,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 1.15,
+      "exit": 0.08917,
+      "closed_at": "2026-12-20T21:02:38+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.01215,
