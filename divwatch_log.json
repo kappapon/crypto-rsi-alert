@@ -24068,6 +24068,19 @@
       "ts": "2026-12-21T01:00:00.000Z",
       "id": "flip:TA_USDT:gate:2026-12-21T01:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.161,
+      "p1_rsi": 74.4699712073256,
+      "p2_high": 0.16146,
+      "p2_rsi": 66.3088391561004,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-21T13:00:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-12-21T13:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
