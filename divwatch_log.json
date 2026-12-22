@@ -24197,6 +24197,19 @@
       "ts": "2026-12-22T17:47:46.713Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-22T11:02:43.002Z",
       "status": "pending"
+    },
+    {
+      "label": "BANK",
+      "p1_high": 0.01372,
+      "p1_rsi": 69.6371939379794,
+      "p2_high": 0.01442,
+      "p2_rsi": 63.7044842988869,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-22T18:15:00.000Z",
+      "id": "armed:BANK_USDT:gate:2026-12-22T18:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
