@@ -23814,7 +23814,15 @@
       "symbol": "BANK_USDT",
       "ts": "2026-12-18T04:17:42.180Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-17T23:32:44.824Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.158,
+      "mfe_r": 2.802,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 1.492,
+      "exit": 0.01185,
+      "closed_at": "2026-12-21T04:17:42+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BANK",
