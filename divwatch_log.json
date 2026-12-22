@@ -24143,6 +24143,19 @@
       "ts": "2026-12-22T04:45:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-22T04:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.16244,
+      "p1_rsi": 67.7850624711536,
+      "p2_high": 0.16308,
+      "p2_rsi": 65.2863622534571,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-22T07:15:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-12-22T07:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
