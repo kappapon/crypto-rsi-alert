@@ -24210,6 +24210,20 @@
       "ts": "2026-12-22T18:15:00.000Z",
       "id": "armed:BANK_USDT:gate:2026-12-22T18:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.01442,
+      "armed_ts": "2026-12-22T19:02:44.011Z",
+      "entry": 0.01432,
+      "label": "BANK",
+      "peak_high": 0.01579,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0160532142857143,
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-22T20:17:42.587Z",
+      "id": "confirmed:BANK_USDT:gate:2026-12-22T19:02:44.011Z",
+      "status": "pending"
     }
   ]
 }
