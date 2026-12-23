@@ -23923,7 +23923,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-19T02:33:03.276Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-18T18:47:39.180Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.298,
+      "mfe_r": 43.489,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 28.397,
+      "exit": 0.000628,
+      "closed_at": "2026-12-22T02:33:03+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TAC",
@@ -24102,7 +24110,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-21T15:48:07.574Z",
       "id": "confirmed:JST_USDT:gate:2026-12-21T13:48:06.574Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.024,
+      "stopped": true,
+      "stop_ts": "2026-12-22T06:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.162013214285714,
+      "closed_at": "2026-12-22T06:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
@@ -24129,7 +24145,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-22T00:18:07.914Z",
       "id": "confirmed:JST_USDT:gate:2026-12-21T16:18:08.656Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.589,
+      "stopped": true,
+      "stop_ts": "2026-12-22T06:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.161986428571429,
+      "closed_at": "2026-12-22T06:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BULLA",
@@ -24182,7 +24206,15 @@
       "symbol": "JST_USDT",
       "ts": "2026-12-22T16:47:45.086Z",
       "id": "confirmed:JST_USDT:gate:2026-12-22T08:02:46.835Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-22T20:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.164135714285714,
+      "closed_at": "2026-12-22T20:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.01372,
@@ -24196,7 +24228,15 @@
       "symbol": "BANK_USDT",
       "ts": "2026-12-22T17:47:46.713Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-22T11:02:43.002Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.0,
+      "stopped": true,
+      "stop_ts": "2026-12-22T18:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.0139039285714286,
+      "closed_at": "2026-12-22T18:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BANK",
