@@ -24383,6 +24383,20 @@
       "ts": "2026-12-23T14:15:00.000Z",
       "id": "armed:TA_USDT:gate:2026-12-23T14:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.08973,
+      "armed_ts": "2026-12-23T15:02:44.352Z",
+      "entry": 0.08969,
+      "label": "TA",
+      "peak_high": 0.09032,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0904503571428571,
+      "symbol": "TA_USDT",
+      "ts": "2026-12-23T18:17:40.069Z",
+      "id": "confirmed:TA_USDT:gate:2026-12-23T15:02:44.352Z",
+      "status": "pending"
     }
   ]
 }
