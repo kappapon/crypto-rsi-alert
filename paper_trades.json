@@ -11190,6 +11190,40 @@
       "symbol": "PLTRBUSDT",
       "tau": 0.35,
       "tp": 189.27384786828668
+    },
+    {
+      "atr": 0.6621459513260043,
+      "breadth": 3,
+      "entry": 13.17,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-23T00:25:17+00:00",
+      "prob": 0.369,
+      "pump_pct": 0.7684,
+      "sl": 13.832145951326003,
+      "stage": "pre",
+      "stage_frac": 0.0842,
+      "status": "open",
+      "symbol": "BBBUSDT",
+      "tau": 0.35,
+      "tp": 11.845708097347991
+    },
+    {
+      "atr": 0.01232273458612346,
+      "breadth": 3,
+      "entry": 0.1009,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-23T00:25:17+00:00",
+      "prob": 0.352,
+      "pump_pct": 1.2721,
+      "sl": 0.11322273458612346,
+      "stage": "mid",
+      "stage_frac": 0.4858,
+      "status": "open",
+      "symbol": "LISTAUSDT",
+      "tau": 0.35,
+      "tp": 0.07625453082775308
     }
   ]
 }
