@@ -24370,6 +24370,19 @@
       "ts": "2026-12-23T13:15:00.000Z",
       "id": "flip:BANK_USDT:gate:2026-12-23T13:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TA",
+      "p1_high": 0.0889,
+      "p1_rsi": 76.6442555756462,
+      "p2_high": 0.08973,
+      "p2_rsi": 66.8025124112428,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TA_USDT",
+      "ts": "2026-12-23T14:15:00.000Z",
+      "id": "armed:TA_USDT:gate:2026-12-23T14:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
