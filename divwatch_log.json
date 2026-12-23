@@ -24317,6 +24317,19 @@
       "ts": "2026-12-23T05:02:41.802Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-23T02:17:41.717Z",
       "status": "pending"
+    },
+    {
+      "label": "KAITO",
+      "p1_high": 0.1101,
+      "p1_rsi": 83.7298041558098,
+      "p2_high": 0.1142,
+      "p2_rsi": 75.7462718946506,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-23T05:30:00.000Z",
+      "id": "armed:KAITO_USDT:gate:2026-12-23T05:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
