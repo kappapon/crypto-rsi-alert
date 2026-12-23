@@ -24410,6 +24410,20 @@
       "ts": "2026-12-23T19:15:00.000Z",
       "id": "armed:PROM_USDT:gate:2026-12-23T19:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 3.871,
+      "armed_ts": "2026-12-23T20:02:43.168Z",
+      "entry": 3.869,
+      "label": "PROM",
+      "peak_high": 3.874,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 3.88010714285714,
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-23T21:17:41.945Z",
+      "id": "confirmed:PROM_USDT:gate:2026-12-23T20:02:43.168Z",
+      "status": "pending"
     }
   ]
 }
