@@ -24316,7 +24316,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-23T05:02:41.802Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-23T02:17:41.717Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 7.585,
+      "stopped": true,
+      "stop_ts": "2026-12-23T10:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 3.81335714285714,
+      "closed_at": "2026-12-23T10:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "KAITO",
@@ -24396,7 +24404,15 @@
       "symbol": "TA_USDT",
       "ts": "2026-12-23T18:17:40.069Z",
       "id": "confirmed:TA_USDT:gate:2026-12-23T15:02:44.352Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.723,
+      "stopped": true,
+      "stop_ts": "2026-12-23T21:00:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.0904503571428571,
+      "closed_at": "2026-12-23T21:00:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "PROM",
@@ -24423,7 +24439,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-23T21:17:41.945Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-23T20:02:43.168Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 3.241,
+      "stopped": true,
+      "stop_ts": "2026-12-23T23:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 3.88010714285714,
+      "closed_at": "2026-12-23T23:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "JST",
