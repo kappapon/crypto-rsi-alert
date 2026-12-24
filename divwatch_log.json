@@ -24662,6 +24662,20 @@
       "ts": "2026-12-24T16:02:45.476Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T14:32:43.753Z",
       "status": "pending"
+    },
+    {
+      "armed_high": 0.000602,
+      "armed_ts": "2026-12-24T09:02:39.908Z",
+      "entry": 0.000592,
+      "label": "TAC",
+      "peak_high": 0.000607,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.000613678571428571,
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-24T16:32:41.988Z",
+      "id": "confirmed:TAC_USDT:gate:2026-12-24T09:02:39.908Z",
+      "status": "pending"
     }
   ]
 }
