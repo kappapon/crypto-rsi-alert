@@ -24528,6 +24528,19 @@
       "ts": "2026-12-24T03:17:42.100Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T00:17:41.938Z",
       "status": "pending"
+    },
+    {
+      "label": "PROM",
+      "p1_high": 3.92,
+      "p1_rsi": 67.5359529169673,
+      "p2_high": 3.947,
+      "p2_rsi": 64.9125712978815,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-24T06:00:00.000Z",
+      "id": "armed:PROM_USDT:gate:2026-12-24T06:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
