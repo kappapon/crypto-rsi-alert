@@ -24635,6 +24635,19 @@
       "ts": "2026-12-24T11:30:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-24T11:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "PROM",
+      "p1_high": 3.986,
+      "p1_rsi": 70.7168184118818,
+      "p2_high": 4.049,
+      "p2_rsi": 64.5248202382851,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-24T13:45:00.000Z",
+      "id": "armed:PROM_USDT:gate:2026-12-24T13:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
