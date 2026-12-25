@@ -24851,6 +24851,20 @@
       "ts": "2026-12-25T08:15:00.000Z",
       "id": "flip:BANK_USDT:gate:2026-12-25T08:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.005535,
+      "armed_ts": "2026-12-25T08:48:08.464Z",
+      "entry": 0.005514,
+      "label": "BULLA",
+      "peak_high": 0.005538,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.00556639285714286,
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-25T10:03:11.332Z",
+      "id": "confirmed:BULLA_USDT:gate:2026-12-25T08:48:08.464Z",
+      "status": "pending"
     }
   ]
 }
