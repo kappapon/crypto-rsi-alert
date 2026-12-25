@@ -24878,6 +24878,19 @@
       "ts": "2026-12-25T10:15:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-25T10:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "KAITO",
+      "p1_high": 0.1146,
+      "p1_rsi": 72.6232846601137,
+      "p2_high": 0.1152,
+      "p2_rsi": 63.7455128938644,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-25T12:30:00.000Z",
+      "id": "armed:KAITO_USDT:gate:2026-12-25T12:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
