@@ -24838,6 +24838,19 @@
       "ts": "2026-12-25T08:00:00.000Z",
       "id": "armed:BULLA_USDT:gate:2026-12-25T08:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_low": 0.01275,
+      "p1_rsi": 34.3479598587767,
+      "p2_low": 0.0126,
+      "p2_rsi": 34.9021871053144,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-25T08:15:00.000Z",
+      "id": "flip:BANK_USDT:gate:2026-12-25T08:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
