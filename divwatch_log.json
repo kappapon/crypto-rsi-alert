@@ -24500,7 +24500,15 @@
       "symbol": "LDO_USDT",
       "ts": "2026-12-24T01:47:38.615Z",
       "id": "confirmed:LDO_USDT:gate:2026-12-23T23:02:38.378Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.167,
+      "stopped": true,
+      "stop_ts": "2026-12-24T02:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.215796428571429,
+      "closed_at": "2026-12-24T02:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "LDO",
@@ -24527,7 +24535,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-24T03:17:42.100Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T00:17:41.938Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.496,
+      "stopped": true,
+      "stop_ts": "2026-12-24T04:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 3.90925,
+      "closed_at": "2026-12-24T04:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "PROM",
@@ -24581,7 +24597,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-24T08:32:40.130Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-24T07:47:39.267Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.85,
+      "stopped": true,
+      "stop_ts": "2026-12-24T17:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000612107142857143,
+      "closed_at": "2026-12-24T17:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TAC",
@@ -24608,7 +24632,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-24T09:17:42.141Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T06:47:41.757Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.052,
+      "stopped": true,
+      "stop_ts": "2026-12-24T09:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 3.97660714285714,
+      "closed_at": "2026-12-24T09:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "TA",
@@ -24661,7 +24693,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-24T16:02:45.476Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T14:32:43.753Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 1.454,
+      "stopped": true,
+      "stop_ts": "2026-12-24T17:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 4.06457142857143,
+      "closed_at": "2026-12-24T17:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "armed_high": 0.000602,
@@ -24675,7 +24715,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-24T16:32:41.988Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-24T09:02:39.908Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 0.185,
+      "stopped": true,
+      "stop_ts": "2026-12-24T17:15:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000613678571428571,
+      "closed_at": "2026-12-24T17:15:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "BANK",
@@ -24729,7 +24777,15 @@
       "symbol": "PROM_USDT",
       "ts": "2026-12-24T18:47:43.025Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-24T18:17:40.991Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 2.122,
+      "stopped": true,
+      "stop_ts": "2026-12-24T21:30:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 4.11382142857143,
+      "closed_at": "2026-12-24T21:30:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "PROM",
