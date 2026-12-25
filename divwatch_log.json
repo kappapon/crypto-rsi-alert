@@ -24904,6 +24904,19 @@
       "ts": "2026-12-25T15:15:00.000Z",
       "id": "armed:TAC_USDT:gate:2026-12-25T15:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.17119,
+      "p1_rsi": 75.8962311679861,
+      "p2_high": 0.17191,
+      "p2_rsi": 64.5241524597566,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-25T18:00:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-12-25T18:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
