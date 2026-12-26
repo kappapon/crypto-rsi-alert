@@ -24971,6 +24971,19 @@
       "exit": 0.000608464285714286,
       "closed_at": "2026-12-25T22:00:00+00:00",
       "horizon_h": 72
+    },
+    {
+      "label": "KAITO",
+      "p1_low": 0.1108,
+      "p1_rsi": 33.6626491745377,
+      "p2_low": 0.1104,
+      "p2_rsi": 36.0147762451834,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-26T08:00:00.000Z",
+      "id": "flip:KAITO_USDT:gate:2026-12-26T08:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
