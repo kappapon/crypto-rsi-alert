@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26T00:21:34+00:00",
+  "updated": "2026-12-27T00:21:46+00:00",
   "confirmed": {
-    "n": 527,
-    "pending": 1,
+    "n": 528,
+    "pending": 0,
     "unscored": 0,
-    "stop_rate": 0.822,
-    "median_mfe_r": 0.85,
+    "stop_rate": 0.82,
+    "median_mfe_r": 0.851,
     "median_mae_r": 1.0,
-    "avg_terminal_r": 0.056,
-    "hit_rate_2r": 0.321
+    "avg_terminal_r": 0.057,
+    "hit_rate_2r": 0.32
   },
   "funnel": {
     "armed": 844,
     "confirmed": 528,
     "conversion": 0.626,
-    "flip": 184
+    "flip": 185
   }
 }

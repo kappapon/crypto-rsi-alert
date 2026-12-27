@@ -24359,7 +24359,15 @@
       "symbol": "KAITO_USDT",
       "ts": "2026-12-23T08:02:37.113Z",
       "id": "confirmed:KAITO_USDT:gate:2026-12-23T06:17:36.603Z",
-      "status": "pending"
+      "status": "closed_expiry",
+      "mae_r": 0.559,
+      "mfe_r": 1.517,
+      "stopped": false,
+      "stop_ts": null,
+      "terminal_r": 0.639,
+      "exit": 0.1107,
+      "closed_at": "2026-12-26T08:02:37+00:00",
+      "horizon_h": 72
     },
     {
       "label": "KAITO",
