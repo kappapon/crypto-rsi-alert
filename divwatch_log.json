@@ -25032,6 +25032,19 @@
       "ts": "2026-12-27T14:03:10.164Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-27T11:33:09.038Z",
       "status": "pending"
+    },
+    {
+      "label": "AKE",
+      "p1_high": 0.0003995,
+      "p1_rsi": 71.1530392641447,
+      "p2_high": 0.0004,
+      "p2_rsi": 67.9860840042135,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "AKE_USDT",
+      "ts": "2026-12-27T16:00:00.000Z",
+      "id": "armed:AKE_USDT:gate:2026-12-27T16:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
