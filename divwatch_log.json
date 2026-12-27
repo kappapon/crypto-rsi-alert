@@ -25098,6 +25098,19 @@
       "ts": "2026-12-27T19:00:00.000Z",
       "id": "armed:PROM_USDT:gate:2026-12-27T19:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_high": 0.01338,
+      "p1_rsi": 67.9295230393279,
+      "p2_high": 0.01339,
+      "p2_rsi": 62.1489126114498,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-27T19:30:00.000Z",
+      "id": "armed:BANK_USDT:gate:2026-12-27T19:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
