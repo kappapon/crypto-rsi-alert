@@ -26174,6 +26174,44 @@
       "symbol": "QNTBUSDT",
       "tau": 0.35,
       "tp": 55.06770338771726
+    },
+    {
+      "atr": 0.002774188280129379,
+      "blocked_at": "2026-12-28T00:27:57+00:00",
+      "blocked_by": "2026-12-26T00:27:10+00:00",
+      "breadth": 2,
+      "entry": 0.0575,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.493,
+      "pump_pct": 0.4914,
+      "rule": "concurrent",
+      "sl": 0.060274188280129384,
+      "stage": "pre",
+      "stage_frac": 0.1741,
+      "status": "blocked",
+      "symbol": "ZBTUSDT",
+      "tau": 0.35,
+      "tp": 0.051951623439741246
+    },
+    {
+      "atr": 1.7701090180992954e-08,
+      "blocked_at": "2026-12-28T00:27:57+00:00",
+      "blocked_by": "2026-12-21T12:00:00+00:00",
+      "breadth": 2,
+      "entry": 4e-07,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.484,
+      "pump_pct": 0.5769,
+      "rule": "cooldown",
+      "sl": 4.177010901809929e-07,
+      "stage": "pre",
+      "stage_frac": 0.0667,
+      "status": "blocked",
+      "symbol": "BTTCUSDT",
+      "tau": 0.35,
+      "tp": 3.6459781963801407e-07
     }
   ]
 }
