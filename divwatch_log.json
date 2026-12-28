@@ -25212,6 +25212,19 @@
       "ts": "2026-12-28T20:30:00.000Z",
       "id": "armed:JST_USDT:gate:2026-12-28T20:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "BANK",
+      "p1_high": 0.01944,
+      "p1_rsi": 71.9693226863043,
+      "p2_high": 0.02096,
+      "p2_rsi": 64.4356895303398,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-28T21:00:00.000Z",
+      "id": "armed:BANK_USDT:gate:2026-12-28T21:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
