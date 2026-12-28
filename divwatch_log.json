@@ -25185,6 +25185,20 @@
       "ts": "2026-12-28T15:30:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-28T15:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.01827,
+      "armed_ts": "2026-12-28T12:48:09.166Z",
+      "entry": 0.01803,
+      "label": "BANK",
+      "peak_high": 0.01944,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0197864285714286,
+      "symbol": "BANK_USDT",
+      "ts": "2026-12-28T17:02:52.108Z",
+      "id": "confirmed:BANK_USDT:gate:2026-12-28T12:48:09.166Z",
+      "status": "pending"
     }
   ]
 }
