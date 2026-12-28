@@ -25133,6 +25133,19 @@
       "ts": "2026-12-27T22:33:08.758Z",
       "id": "confirmed:BANK_USDT:gate:2026-12-27T20:18:09.082Z",
       "status": "pending"
+    },
+    {
+      "label": "BULLA",
+      "p1_low": 0.004894,
+      "p1_rsi": 24.87261645649,
+      "p2_low": 0.004812,
+      "p2_rsi": 27.2398448837346,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-28T07:45:00.000Z",
+      "id": "flip:BULLA_USDT:gate:2026-12-28T07:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
