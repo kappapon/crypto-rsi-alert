@@ -25159,6 +25159,19 @@
       "ts": "2026-12-28T12:00:00.000Z",
       "id": "armed:BANK_USDT:gate:2026-12-28T12:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "LDO",
+      "p1_low": 0.2095,
+      "p1_rsi": 21.0112029308315,
+      "p2_low": 0.2084,
+      "p2_rsi": 33.9626692257013,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-28T12:15:00.000Z",
+      "id": "flip:LDO_USDT:gate:2026-12-28T12:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
