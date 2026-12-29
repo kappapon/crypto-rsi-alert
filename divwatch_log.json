@@ -25334,6 +25334,19 @@
       "ts": "2026-12-29T08:47:23.731Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-29T07:32:26.085Z",
       "status": "pending"
+    },
+    {
+      "label": "KAITO",
+      "p1_high": 0.1095,
+      "p1_rsi": 69.5240582925373,
+      "p2_high": 0.1097,
+      "p2_rsi": 60.6589429447108,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "KAITO_USDT",
+      "ts": "2026-12-29T08:30:00.000Z",
+      "id": "armed:KAITO_USDT:gate:2026-12-29T08:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
