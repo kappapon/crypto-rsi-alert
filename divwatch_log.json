@@ -25347,6 +25347,20 @@
       "ts": "2026-12-29T08:30:00.000Z",
       "id": "armed:KAITO_USDT:gate:2026-12-29T08:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.005037,
+      "armed_ts": "2026-12-29T05:32:28.912Z",
+      "entry": 0.004996,
+      "label": "BULLA",
+      "peak_high": 0.005218,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.00524132142857143,
+      "symbol": "BULLA_USDT",
+      "ts": "2026-12-29T11:02:51.233Z",
+      "id": "confirmed:BULLA_USDT:gate:2026-12-29T05:32:28.912Z",
+      "status": "pending"
     }
   ]
 }
