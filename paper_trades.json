@@ -11291,19 +11291,40 @@
     {
       "atr": 0.002822135520150049,
       "breadth": 4,
+      "closed_at": "2026-12-28T20:00:00+00:00",
       "entry": 0.0598,
       "entry_is_live": true,
       "exchange": "binance_spot",
+      "exit": 0.0541557289596999,
       "opened_at": "2026-12-26T00:27:10+00:00",
       "prob": 0.439,
       "pump_pct": 0.4914,
+      "r": 2.0,
+      "r_net": 1.936,
       "sl": 0.06262213552015004,
       "stage": "pre",
       "stage_frac": 0.0597,
-      "status": "open",
+      "status": "closed_tp",
       "symbol": "ZBTUSDT",
       "tau": 0.35,
       "tp": 0.0541557289596999
+    },
+    {
+      "atr": 0.0028474605458344232,
+      "breadth": 2,
+      "entry": 0.0548,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-29T00:26:01+00:00",
+      "prob": 0.358,
+      "pump_pct": 0.4914,
+      "sl": 0.057647460545834424,
+      "stage": "early",
+      "stage_frac": 0.3085,
+      "status": "open",
+      "symbol": "ZBTUSDT",
+      "tau": 0.35,
+      "tp": 0.04910507890833116
     }
   ]
 }
