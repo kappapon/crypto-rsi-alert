@@ -25307,6 +25307,19 @@
       "ts": "2026-12-29T06:15:00.000Z",
       "id": "armed:AKE_USDT:gate:2026-12-29T06:15:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "TAC",
+      "p1_high": 0.000568,
+      "p1_rsi": 69.9776717991098,
+      "p2_high": 0.000569,
+      "p2_rsi": 65.0174035409421,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-29T06:45:00.000Z",
+      "id": "armed:TAC_USDT:gate:2026-12-29T06:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
