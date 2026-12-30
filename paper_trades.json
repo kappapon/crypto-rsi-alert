@@ -11181,16 +11181,20 @@
     {
       "atr": 7.888076065856666,
       "breadth": 2,
+      "closed_at": "2026-12-29T00:27:02+00:00",
       "entry": 205.05,
       "entry_is_live": true,
       "exchange": "binance_spot",
+      "exit": 206.83,
       "opened_at": "2026-12-19T00:27:02+00:00",
       "prob": 0.356,
       "pump_pct": 0.4466,
+      "r": -0.226,
+      "r_net": -0.304,
       "sl": 212.93807606585668,
       "stage": "pre",
       "stage_frac": 0.0185,
-      "status": "open",
+      "status": "closed_expiry",
       "symbol": "PLTRBUSDT",
       "tau": 0.35,
       "tp": 189.27384786828668
@@ -11325,6 +11329,23 @@
       "symbol": "ZBTUSDT",
       "tau": 0.35,
       "tp": 0.04910507890833116
+    },
+    {
+      "atr": 0.326591116353953,
+      "breadth": 4,
+      "entry": 3.329,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "opened_at": "2026-12-30T00:25:27+00:00",
+      "prob": 0.355,
+      "pump_pct": 1.0301,
+      "sl": 3.6555911163539534,
+      "stage": "early",
+      "stage_frac": 0.3484,
+      "status": "open",
+      "symbol": "BANANAUSDT",
+      "tau": 0.35,
+      "tp": 2.675817767292094
     }
   ]
 }
