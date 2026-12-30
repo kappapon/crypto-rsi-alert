@@ -25454,6 +25454,19 @@
       "ts": "2026-12-30T06:47:23.528Z",
       "id": "confirmed:JST_USDT:gate:2026-12-30T05:17:24.344Z",
       "status": "pending"
+    },
+    {
+      "label": "JST",
+      "p1_high": 0.18843,
+      "p1_rsi": 68.7680976754158,
+      "p2_high": 0.18977,
+      "p2_rsi": 67.0982172810529,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-30T06:30:00.000Z",
+      "id": "armed:JST_USDT:gate:2026-12-30T06:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
