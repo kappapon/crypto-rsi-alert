@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T00:21:26+00:00",
+  "updated": "2026-12-30T00:20:48+00:00",
   "confirmed": {
     "n": 531,
-    "pending": 1,
+    "pending": 4,
     "unscored": 0,
     "stop_rate": 0.821,
     "median_mfe_r": 0.85,
@@ -11,9 +11,9 @@
     "hit_rate_2r": 0.318
   },
   "funnel": {
-    "armed": 855,
-    "confirmed": 532,
-    "conversion": 0.622,
-    "flip": 187
+    "armed": 862,
+    "confirmed": 535,
+    "conversion": 0.621,
+    "flip": 189
   }
 }
