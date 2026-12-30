@@ -25481,6 +25481,19 @@
       "ts": "2026-12-30T07:47:22.355Z",
       "id": "confirmed:JST_USDT:gate:2026-12-30T07:17:24.112Z",
       "status": "pending"
+    },
+    {
+      "label": "TAC",
+      "p1_high": 0.000567,
+      "p1_rsi": 65.7417380295158,
+      "p2_high": 0.000572,
+      "p2_rsi": 56.8462382873125,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "TAC_USDT",
+      "ts": "2026-12-30T11:00:00.000Z",
+      "id": "armed:TAC_USDT:gate:2026-12-30T11:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
