@@ -25725,6 +25725,19 @@
       "ts": "2026-12-31T13:02:22.379Z",
       "id": "confirmed:PROM_USDT:gate:2026-12-31T10:47:22.719Z",
       "status": "pending"
+    },
+    {
+      "label": "LDO",
+      "p1_low": 0.2133,
+      "p1_rsi": 18.1005591689899,
+      "p2_low": 0.2127,
+      "p2_rsi": 21.7908602222972,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-31T17:30:00.000Z",
+      "id": "flip:LDO_USDT:gate:2026-12-31T17:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
