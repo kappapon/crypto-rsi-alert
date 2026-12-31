@@ -25605,6 +25605,19 @@
       "ts": "2026-12-31T01:00:00.000Z",
       "id": "armed:LDO_USDT:gate:2026-12-31T01:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "JST",
+      "p1_low": 0.18488,
+      "p1_rsi": 33.8397826671234,
+      "p2_low": 0.18419,
+      "p2_rsi": 49.8574840459039,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "JST_USDT",
+      "ts": "2026-12-31T02:00:00.000Z",
+      "id": "flip:JST_USDT:gate:2026-12-31T02:00:00.000Z",
+      "status": "logged"
     }
   ]
 }
