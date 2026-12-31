@@ -25578,6 +25578,20 @@
       "ts": "2026-12-30T19:00:00.000Z",
       "id": "flip:LDO_USDT:gate:2026-12-30T19:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.229,
+      "armed_ts": "2026-12-30T15:32:19.912Z",
+      "entry": 0.2274,
+      "label": "LDO",
+      "peak_high": 0.2316,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.232585714285714,
+      "symbol": "LDO_USDT",
+      "ts": "2026-12-31T01:47:19.755Z",
+      "id": "confirmed:LDO_USDT:gate:2026-12-30T15:32:19.912Z",
+      "status": "pending"
     }
   ]
 }
