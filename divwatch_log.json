@@ -25631,6 +25631,19 @@
       "ts": "2026-12-31T04:00:00.000Z",
       "id": "armed:AKE_USDT:gate:2026-12-31T04:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "PROM",
+      "p1_high": 4.187,
+      "p1_rsi": 72.1507448047047,
+      "p2_high": 4.24,
+      "p2_rsi": 66.5103044032438,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "PROM_USDT",
+      "ts": "2026-12-31T05:15:00.000Z",
+      "id": "armed:PROM_USDT:gate:2026-12-31T05:15:00.000Z",
+      "status": "logged"
     }
   ]
 }
