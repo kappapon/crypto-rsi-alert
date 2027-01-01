@@ -26350,6 +26350,44 @@
       "symbol": "ZBTUSDT",
       "tau": 0.35,
       "tp": 0.04900897109953043
+    },
+    {
+      "atr": 0.651785197264378,
+      "blocked_at": "2027-01-01T00:27:49+00:00",
+      "blocked_by": "2026-12-30T04:00:00+00:00",
+      "breadth": 3,
+      "entry": 4.884,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.365,
+      "pump_pct": 2.6893,
+      "rule": "cooldown",
+      "sl": 5.535785197264378,
+      "stage": "mid",
+      "stage_frac": 0.4601,
+      "status": "blocked",
+      "symbol": "BANANAUSDT",
+      "tau": 0.35,
+      "tp": 3.5804296054712443
+    },
+    {
+      "atr": 0.012504657123298868,
+      "blocked_at": "2027-01-01T00:27:49+00:00",
+      "blocked_by": "2026-12-31T12:00:00+00:00",
+      "breadth": 3,
+      "entry": 0.1352,
+      "entry_is_live": true,
+      "exchange": "binance_spot",
+      "prob": 0.351,
+      "pump_pct": 1.2133,
+      "rule": "cooldown",
+      "sl": 0.14770465712329886,
+      "stage": "early",
+      "stage_frac": 0.3385,
+      "status": "blocked",
+      "symbol": "COWUSDT",
+      "tau": 0.35,
+      "tp": 0.11019068575340225
     }
   ]
 }
