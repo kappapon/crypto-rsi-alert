@@ -25759,6 +25759,19 @@
       "ts": "2027-01-01T00:45:00.000Z",
       "id": "flip:PROM_USDT:gate:2027-01-01T00:45:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "AKE",
+      "p1_high": 0.0003606,
+      "p1_rsi": 65.8560028750499,
+      "p2_high": 0.0003622,
+      "p2_rsi": 61.6041276644153,
+      "source": "gate",
+      "stage": "armed",
+      "symbol": "AKE_USDT",
+      "ts": "2027-01-01T05:45:00.000Z",
+      "id": "armed:AKE_USDT:gate:2027-01-01T05:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
