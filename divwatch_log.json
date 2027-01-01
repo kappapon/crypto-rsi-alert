@@ -25746,6 +25746,19 @@
       "ts": "2026-12-31T17:30:00.000Z",
       "id": "flip:LDO_USDT:gate:2026-12-31T17:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "PROM",
+      "p1_low": 4.06,
+      "p1_rsi": 30.2843589663617,
+      "p2_low": 4.059,
+      "p2_rsi": 35.9057431639642,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "PROM_USDT",
+      "ts": "2027-01-01T00:45:00.000Z",
+      "id": "flip:PROM_USDT:gate:2027-01-01T00:45:00.000Z",
+      "status": "logged"
     }
   ]
 }
