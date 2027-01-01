@@ -25341,7 +25341,15 @@
       "symbol": "TAC_USDT",
       "ts": "2026-12-29T08:47:23.731Z",
       "id": "confirmed:TAC_USDT:gate:2026-12-29T07:32:26.085Z",
-      "status": "pending"
+      "status": "closed_sl",
+      "mae_r": 1.0,
+      "mfe_r": 10.07,
+      "stopped": true,
+      "stop_ts": "2026-12-31T03:45:00+00:00",
+      "terminal_r": -1.0,
+      "exit": 0.000572071428571429,
+      "closed_at": "2026-12-31T03:45:00+00:00",
+      "horizon_h": 72
     },
     {
       "label": "KAITO",
