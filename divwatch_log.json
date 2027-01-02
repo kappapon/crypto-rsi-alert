@@ -25844,6 +25844,19 @@
       "ts": "2027-01-01T23:00:00.000Z",
       "id": "flip:LDO_USDT:gate:2027-01-01T23:00:00.000Z",
       "status": "logged"
+    },
+    {
+      "label": "AKE",
+      "p1_low": 0.000336,
+      "p1_rsi": 23.0092731286526,
+      "p2_low": 0.0003354,
+      "p2_rsi": 32.5171327407088,
+      "source": "gate",
+      "stage": "flip",
+      "symbol": "AKE_USDT",
+      "ts": "2027-01-02T04:30:00.000Z",
+      "id": "flip:AKE_USDT:gate:2027-01-02T04:30:00.000Z",
+      "status": "logged"
     }
   ]
 }
