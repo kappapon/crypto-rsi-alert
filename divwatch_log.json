@@ -25870,6 +25870,20 @@
       "ts": "2027-01-02T04:30:00.000Z",
       "id": "armed:TA_USDT:gate:2027-01-02T04:30:00.000Z",
       "status": "logged"
+    },
+    {
+      "armed_high": 0.08306,
+      "armed_ts": "2027-01-02T05:17:52.000Z",
+      "entry": 0.08226,
+      "label": "TA",
+      "peak_high": 0.09366,
+      "source": "gate",
+      "stage": "confirmed",
+      "stop": 0.0940714285714286,
+      "symbol": "TA_USDT",
+      "ts": "2027-01-02T13:02:49.310Z",
+      "id": "confirmed:TA_USDT:gate:2027-01-02T05:17:52.000Z",
+      "status": "pending"
     }
   ]
 }
